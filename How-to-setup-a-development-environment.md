@@ -1,3 +1,5 @@
+Setting up an environment is a super easy process 😃, just follow the instructions below and you should be good.
+
 1. Clone this GitHub repository to your machine ([GitHub Desktop](https://desktop.github.com) is recommended).
 2. Download [Unity](https://unity.com/download).
 3. Open the Unity Hub and create or sign in to your existing Unity ID account.
