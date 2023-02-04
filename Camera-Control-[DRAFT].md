@@ -1,23 +1,24 @@
 #  There are 3 types of camera control:
 
-1. Fixed
-2. Dynamic
-3. Free
+1. Fixed.
+2. Dynamic.
+3. Free.
 
 ## Fixed Camera Control
 
-Allows you to move the camera with predefined positions around the venue.
+It allows you to move the camera with predefined positions around the stadium.
 
 ## Dynamic Camera Control
 
-Adds camera movements around the venue. Such movements include:
-- Aerial View
-- Tilt
-- ...
+It allows you to view the stadium from different perspectives with camera movement.
+
+Right not only **Aerial View** is implemented, which rotates around the stadium, like a helicopter view.
 
 ## Free Camera Control
 
-Allows you to move around the venue freely.
+It allows you to move around the stadium freely with control of keyboards and a mouse.
+
+⚠️ Currently not implemented.
 
 ### Attribution Links
 
