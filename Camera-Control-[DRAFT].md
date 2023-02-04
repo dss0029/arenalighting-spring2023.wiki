@@ -20,7 +20,7 @@ It allows you to move around the stadium freely with control of keyboards and a 
 
 ⚠️ Currently not implemented.
 
-### Attribution Links
+## Attribution Links
 
 Thanks to these assets we were able to make better UI/UX.
 
