@@ -8,11 +8,15 @@
 
 It allows you to move the camera with predefined positions around the stadium.
 
+![](https://github.com/dss0029/arenalighting-spring2023/blob/camera-control/assets/camera_control_users_guide/fixed_camera_mode.gif)
+
 ## Dynamic Camera Control
 
 It allows you to view the stadium from different perspectives with camera movement.
 
 Right not only **Aerial View** is implemented, which rotates around the stadium, like a helicopter view.
+
+![](https://github.com/dss0029/arenalighting-spring2023/blob/camera-control/assets/camera_control_users_guide/dynamic_camera_mode.gif)
 
 ## Free Camera Control
 
