@@ -22,7 +22,7 @@ This camera control mode moves the camera to fixed positions around the stadium.
 
 This camera control mode controls any movement in predefined patterns. Those predefined patterns are provided to a user and can be customized *soon*.
 
-Available Patterns:
+### Available Patterns:
 - Aerial View. Rotates the camera around the stadium, like from the helicopter view.
 
 ### In Progress Features 🔄
