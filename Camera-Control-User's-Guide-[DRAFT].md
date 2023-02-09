@@ -1,4 +1,7 @@
-#  There are 3 types of camera control:
+# Camera Control
+Camera control allows you to view the light show at the stadium from various perspectives such as particular sections, areas, top view, side view, etc. These are fixed positions and can be managed in the **fixed camera control** mode. In addition to that you view the show by moving around the stadium. There are predefined camera movements available in the **dynamic camera control** mode. Such moments include moving around the stadium (Aerial View), passing on the side, etc. If you would like to move around the stadium freely like from the drone there is a **free camera control** mode available too. More detailed information about each mode is described below.
+
+##  There are 3 modes of camera control:
 
 1. Fixed.
 2. Dynamic.
@@ -6,23 +9,32 @@
 
 ## Fixed Camera Control
 
-It allows you to move the camera with predefined positions around the stadium.
-
 ![Loading...](https://github.com/dss0029/arenalighting-spring2023/blob/camera-control/assets/camera_control_users_guide/fixed_camera_mode.gif)
+
+This camera control mode moves the camera to fixed positions around the stadium. You can change locations by clicking left or right on the Camera Control user interface. Additional fixed locations can be added manually by a user *soon*.
+
+### In Progress Features 🔄
+- As a user, I can add a custom fixed position.
 
 ## Dynamic Camera Control
 
-It allows you to view the stadium from different perspectives with camera movement.
-
-Right not only **Aerial View** is implemented, which rotates around the stadium, like a helicopter view.
-
 ![Loading...](https://github.com/dss0029/arenalighting-spring2023/blob/camera-control/assets/camera_control_users_guide/dynamic_camera_mode.gif)
+
+This camera control mode controls any movement in predefined patterns. Those predefined patterns are provided to a user and can be customized *soon*.
+
+Available Patterns:
+- Aerial View. Rotates the camera around the stadium, like from the helicopter view.
+
+### In Progress Features 🔄
+- As a user, I can customize the Aerial View pattern.
 
 ## Free Camera Control
 
-It allows you to move around the stadium freely with control of keyboards and a mouse.
+This camera control mode allows you to interact with a camera and control it in different patterns.
 
-⚠️ Currently not implemented.
+### In Progress Features 🔄
+- As a user, I can move the camera like a drone.
+> Move around the stadium freely with the control of keyboards (W, A, S, D) and a mouse (to rotate the camera).
 
 ## Attribution Links
 
