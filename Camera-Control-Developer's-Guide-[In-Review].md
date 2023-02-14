@@ -44,4 +44,7 @@ All camera control scripts are located in the `Scripts/Camera Control` folder. T
 The documentation regarding the code is in the script itself.
 
 ## FAQ
-> ℹ️ TODO: FAQ
+> ℹ️ TODO: FAQ.
+
+### How to add more fixed positions?
+> ℹ️ TODO: Answer.
