@@ -36,9 +36,12 @@ Game Objects when the Free mode is selected.
 All camera control scripts are located in the `Scripts/Camera Control` folder. There are 5 scripts for the camera control:
 - `CameraControl` - Main script that enables and disables corresponding game objects of each mode. It listens to the UI that is on top.
 - `FixedCameraControl` - The script that powers fixed camera control.
-- `FixedCameraControlData` - The script that enables the import of fixed positions around the stadium. For the sake of clarity, values are exported into the JSON file instead of being hardcoded in the code.
+- `FixedCameraControlData` - The script that enables the import of fixed positions around the stadium. For the sake of clarity, `FixedCameraControl` loads values of positions from the JSON file instead of being hardcoded in the code.
 - `FixedCameraControl` - The script that powers fixed camera control.
 - `DynamicCameraControl` - The script that powers dynamic camera control.
 - `FreeCameraControl` - The script that powers free camera control.
 
 The documentation regarding the code is in the script itself.
+
+## FAQ
+> ℹ️ TODO: FAQ
