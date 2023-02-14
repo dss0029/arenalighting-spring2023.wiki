@@ -7,6 +7,8 @@ Camera control allows you to view the light show at the stadium from various per
 2. Dynamic.
 3. Free.
 
+> ℹ️ TODO: Add UI docs & images.
+
 ## Fixed Camera Control
 
 ![Loading...](https://github.com/dss0029/arenalighting-spring2023/blob/camera-control/assets/camera_control_users_guide/fixed_camera_mode.gif)
