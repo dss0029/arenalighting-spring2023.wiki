@@ -44,7 +44,7 @@ All camera control scripts are located in the `Scripts/Camera Control` folder. T
 The documentation regarding the code is in the script itself.
 
 ## FAQ
-> ℹ️ TODO: FAQ.
 
 ### How to add more fixed positions?
-> ℹ️ TODO: Answer.
+
+Go to the `Assets/CameraData/Resources` folder and find the file called `FixedCameraControlData.json`. Using the same pattern in the `.json` file add more positions. **NOTE** that you can not access the file and change positions during the run-time because it is an asset file. For more information about this go to the unity [documentation](https://docs.unity3d.com/Manual/class-TextAsset.html).
