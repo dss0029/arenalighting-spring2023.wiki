@@ -1,13 +1,17 @@
 # Camera Control
 Camera control allows you to view the light show at the stadium from various perspectives such as particular sections, areas, top view, side view, etc. These are fixed positions and can be managed in the **fixed camera control** mode. In addition to that you view the show by moving around the stadium. There are predefined camera movements available in the **dynamic camera control** mode. Such moments include moving around the stadium (Aerial View), passing on the side, etc. If you would like to move around the stadium freely like from the drone there is a **free camera control** mode. I've shared more detailed information about each method below.
 
+## Camera Control UI
+
+The camera control user interface (UI) is at the top-left corner of the screen. It consists of two left-right switching boxes.
+
+![camera_control_ui_fullscreen](https://user-images.githubusercontent.com/25746993/219883208-5c1a8e08-1522-49ca-ac92-a86a5c67ac11.png)
+
 ##  There are 3 modes of camera control:
 
 1. Fixed.
 2. Dynamic.
 3. Free.
-
-> ℹ️ TODO: Add UI docs & images.
 
 ## Fixed Camera Control
 
@@ -50,5 +54,5 @@ This camera control mode allows you to interact with a camera and control it in 
 
 Thanks to these assets we were able to make better UI/UX.
 
-[Right Arrow](https://www.flaticon.com/free-icon/right-arrow_271228?related_id=271228&origin=pack)
 [Left Arrow](https://www.flaticon.com/free-icon/left-arrow_271220?related_id=271220&origin=pack)
+[Right Arrow](https://www.flaticon.com/free-icon/right-arrow_271228?related_id=271228&origin=pack)
