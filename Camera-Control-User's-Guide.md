@@ -15,7 +15,7 @@ The camera control user interface (UI) is at the top-left corner of the screen. 
 
 ## Fixed Camera Control
 
-![Loading...](https://github.com/dss0029/arenalighting-spring2023/blob/camera-control/assets/camera_control_users_guide/fixed_camera_mode.gif)
+![Loading...](https://github.com/dss0029/arenalighting-spring2023/blob/main/assets/camera_control_users_guide/fixed_camera_mode.gif "GIF is Loading...")
 
 This camera control mode moves the camera to fixed positions around the stadium. You can change locations by clicking left or right on the Camera Control user interface. Additional fixed locations can be added manually by a user *soon*.
 
@@ -25,7 +25,7 @@ This camera control mode moves the camera to fixed positions around the stadium.
 
 ## Dynamic Camera Control
 
-![Loading...](https://github.com/dss0029/arenalighting-spring2023/blob/camera-control/assets/camera_control_users_guide/dynamic_camera_mode.gif)
+![Loading...](https://github.com/dss0029/arenalighting-spring2023/blob/main/assets/camera_control_users_guide/dynamic_camera_mode.gif "GIF is Loading...")
 
 This camera control mode controls any movement in predefined patterns. Those predefined patterns are provided to a user and can be customized *soon*.
 
@@ -37,7 +37,7 @@ This camera control mode controls any movement in predefined patterns. Those pre
 
 ## Free Camera Control
 
-![Loading...](https://github.com/dss0029/arenalighting-spring2023/blob/camera-control/assets/camera_control_users_guide/free_camera_mode.gif)
+![Loading...](https://github.com/dss0029/arenalighting-spring2023/blob/main/assets/camera_control_users_guide/free_camera_mode.gif "GIF is Loading...")
 
 This camera control mode allows you to interact with a camera and control it in different patterns.
 
