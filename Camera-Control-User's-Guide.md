@@ -33,7 +33,8 @@ This camera control mode controls any movement in predefined patterns. Those pre
 - Aerial View. Rotates the camera around the stadium, like from the helicopter view.
 
 ### User stories of the Dynamic Camera Control
-- ✅ As a user, I can customize the Aerial View pattern.
+- ✅ As a user, I have an Aerial View pattern.
+- 📝 As a user, I can customize the Aerial View pattern.
 
 ## Free Camera Control
 
