@@ -54,6 +54,8 @@ This is a comprehensive step-by-step guide on how to contribute to the project f
 
 ### Documentation Guideline
 
+> TODO: Update this section.
+
 This section describes best practices on the documentation part of the project. This current repository contains a tab named `wiki`. There you can find all the necessary documentation related to the project.
 
 Required documentation:
