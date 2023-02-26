@@ -1,5 +1,3 @@
-# Setup Smart Merge Tool
-
 Before doing a merge of work in the project, you need to set up the "Smart Merge" tool made by Unity to easily resolve conflicted files. Note that this is only done once while setting up a project.
 
 1. First create a `.gitconfig` file in the root of the repository.
