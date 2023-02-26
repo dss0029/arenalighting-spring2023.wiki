@@ -52,13 +52,25 @@ This is a comprehensive step-by-step guide on how to contribute to the project f
 
 ## Documentation Guideline
 
-> TODO: Update this section.
+This section describes best practices on the documentation part of the project. You are in the repository tab `wiki`. There you can find all the necessary documentation related to the project.
 
-This section describes best practices on the documentation part of the project. This current repository contains a tab named `wiki`. There you can find all the necessary documentation related to the project.
+You should document two files for each feature. Required documentations are:
+- **User's Guide** documentation
+- **Developer's Guide** documentation
 
-Required documentation:
-- User's documentation
-- Developer's documentation
+### User's Guide
+
+The user's guide is a guide for the end user of the project. It should contain essential information about how to use the particular feature. Including visual examples like images and GIFs will is highly recommended.
+
+> Please follow the format of the existing user's guides.
+
+### Developer's Guide
+
+The developer's guide is a guide meant for **you** who want to quickly understand a particular feature. The guide should describe:
+- All GameObjects related to the feature. For example, the buttons, controller objects, any UI objects, visible objects, and even invisible objects too.
+- All the scripts related to the feature also should be listed and provided with brief summary of the script. For the code documentation, write it in the script.
+
+> Please follow the format of the existing developer's guides.
 
 ## Merge Guideline
 
@@ -70,7 +82,7 @@ When you work on a project with multiple team members, you will have to combine 
 
 To merge your branch with another branch use the following commands:
 1. Open a console.
-2. Navigate to the project folder (.../arenalighting-spring2023).
+2. Navigate to the project directory (.../arenalighting-spring2023).
 3. Run the merge command `git merge <branch_name>`, for example, `git merge main` to merge with a main branch.
 
 ### If merge conflicts occur
@@ -83,7 +95,7 @@ To merge your branch with another branch use the following commands:
 ## Pull Request (PR) Guideline
 
 A pull request is a tool to integrate your work with the production code. Here are important tips to do the PR:
-1. Specify a user story as a title. If PR contains multiple user stories title the feature name, and in the description specify the user stories implemented.
+1. Specify a user story as a title. If PR contains multiple user stories title the feature name, and the description specifying the user stories implemented.
 2. In the description briefly summarize the updates you made to the project. 
 3. Update the `CHANGELOG.md` using the same format.
 
