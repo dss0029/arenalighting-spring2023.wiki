@@ -34,6 +34,8 @@ cmd = 'D:\\Unity\\2020.3.27f1\\Editor\\Data\\ToolsUnityYAMLMerge.exe' merge -p "
 
 3. Instead of the `D:\\Unity\\2020.3.27f1\\Editor\\Data\\ToolsUnityYAMLMerge.exe`, specify the path of your Unity editor. For the MacOSX it should be in this format `/Applications/Unity/Unity.app/Contents/Tools/UnityYAMLMerge`.
 
+4. Save the file, you are good to go.
+
 To find the location of your editor:
 
 1. Go to the installs tab on the left and click the settings icon button of the editor.
