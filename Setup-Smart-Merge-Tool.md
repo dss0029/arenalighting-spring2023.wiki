@@ -2,7 +2,7 @@ Before doing a merge of work in the project, you need to set up the "Smart Merge
 
 ### Configure Unity
 
-1. Open the **stadium** project in the **Unity Hub**.
+1. Open the `stadium` project in the **Unity Hub**.
 2. Select `Edit` on the top left.
 3. Find and click `Project Settings`.
 
