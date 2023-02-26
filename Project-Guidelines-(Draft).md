@@ -1,5 +1,3 @@
-# Project Guidelines
-
 This article contains an essential step-by-step process on how to create, organize and maintain the project.
 
 ## Table of Contents
