@@ -52,11 +52,11 @@ This is a comprehensive step-by-step guide on how to contribute to the project f
 
 ## Documentation Guideline
 
-This section describes best practices on the documentation part of the project. You are in the repository tab `wiki`. There you can find all the necessary documentation related to the project.
+This section describes best practices on the documentation part of the project. You are in the repository tab `wiki`. Here you can find all the necessary documentation related to the project.
 
-You should document two files for each feature. Required documentations are:
-- **User's Guide** documentation
-- **Developer's Guide** documentation
+You should make two documentation files for each feature:
+- **User's Guide**
+- **Developer's Guide**
 
 ### User's Guide
 
