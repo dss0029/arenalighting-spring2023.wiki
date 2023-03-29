@@ -9,6 +9,9 @@ It consists of four components:
 2. Music loader.
 3. Music to light effects.
 4. Volume control.
+5. Playback control.
+
+![image](https://user-images.githubusercontent.com/25746993/228414851-49825009-c42c-4083-9bbb-0002df86275f.png)
 
 ### Play, Pause, and Stop control
 You can play music by clicking the play button, and the pause button appears. When you click the stop button, the music starts from the beginning.
