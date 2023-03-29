@@ -4,6 +4,7 @@
 
 ## Music To Light Control User Interface/Experience
 Music to light control is located at the bottom-right corner of the screen.
+
 ![music-to-light-feature](https://user-images.githubusercontent.com/25746993/228419364-aefd6346-201c-4615-997d-87aa7585899d.png)
 
 ## Music to Light Controls
