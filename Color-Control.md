@@ -46,8 +46,13 @@ The gradient object is now formed, but it does not perform any action on its own
 
 With the code now working for gradient changes, we wanted both options to be available to choose - immediate or gradual color changing. To facilitate this, a toggle UI was added, labeled "Color Crossfade". If this toggle is checked, then when a button is pressed or a user input hexadecimal code is given, the gradient light change will occur. If not checked, the original instant change will occur.
 
-### Future Iteration | Timing Control
-The only further planned refinement of this functionality will be to add options for the specific timing of the gradient color change - i.e., slow changes, or back-and-forth changes. This will simply read a new form of UI to determine the desired timing, which will change the time values when creating the related gradient object.
+### Third Iteration | Randomizing and Timing
+A refinement was made to the crossfade functionality in this Cycle (Cycle 3) - timing control. Now, a user-input time (in seconds) is read from the timing input box whenever a color crossfade is initiated. This timing is used instead of the previously default timing of 1 second. When creating the gradient scale, multiple values are taken in - starting color, ending color, starting time, and ending time. The only change for this is instead of automatically assuming a start time of 0 and an ending time of 1, the ending time is instead read from the input box, creating a “longer” gradient. 
+
+The main new feature for color control in this Cycle is the Randomize functionality. The idea came up at the end of the previous cycle to allow a button that would set each LED to a random Auburn color (blue, orange, or white). In this Cycle, that functionality was added. This functionality was added to the ButtonController script, which controls the other Color Effect Buttons. The setRandom function listens for a button press on the “Randomize” button, and on activation will go through each LED, choose a random number between 1 and 5, and based on that number, assign a color. 1 and 2 assign blue, 3 and 4 assign orange, and 5 assign white, meaning the distribution of colors favor blue and orange, as intended. Each LED is set to its corresponding color.
+
+Additionally, a “Continual Random” toggle was added, which also works within the ButtonController script. When toggled, it starts a sequence of calling the setRandom function repeatedly until un-toggled, causing the lights in the stadium to constantly be set to random colors. 
+
 
 
 
